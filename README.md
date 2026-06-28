@@ -19,7 +19,4 @@ Logstash сконфигурирован для приёма JSON-сообщен�
 Логи успешно собираются Filebeat, обрабатываются Logstash и отображаются в Kibana. Видны сообщения от тестового приложения.
 ![Kibana Discover](screenshots/task2_kibana_discover.png)
 
-## Конфигурация
-- **docker-compose.yml**: Манифест для запуска стека (single-node Elasticsearch).
-- **logstash/pipeline/logstash.conf**: Конфигурация pipelines (input: beats/tcp, output: elasticsearch).
-- **filebeat/filebeat.yml**: Конфигурация сбора Docker-логов и отправки в Logstash.
+
